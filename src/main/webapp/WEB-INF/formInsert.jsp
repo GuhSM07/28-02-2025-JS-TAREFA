@@ -8,10 +8,10 @@
     </head>
         <body>
             <h1>Nova Tarefas!</h1>
-           <from acion="/tarefas/insert" method="post">
+           <form acion="/tarefas/insert" method="post">
             <label>Descrição</label>
-            <input> type+"text" name="descrição" />
-            <button type=""submite">Salvar</button>
-           </from>
+            <input type="text" name="descricao"/>
+            <button type="submit">Salvar</button>
+           </form>
         </body>
 </html>
